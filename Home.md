@@ -53,7 +53,7 @@
             margin-top: 20px;
         }
         .promotion img {
-            width: 50%; /* ลดขนาดภาพ 50% */
+            width: 25%; /* ลดขนาดภาพ 50% */
             height: auto;
             border-radius: 8px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
