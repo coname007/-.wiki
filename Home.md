@@ -40,6 +40,15 @@
             padding: 20px;
             margin-bottom: 20px;
         }
+        .promotion {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .promotion img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+        }
         footer {
             background-color: #004aad;
             color: white;
@@ -76,10 +85,11 @@
             <p>สมัครสมาชิกกับเราง่ายๆ เพียงคลิกที่ลิงก์ด้านล่างหรือแอด LINE เพื่อรับข่าวสารและโปรโมชั่นพิเศษ</p>
             <p><a href="https://page.line.me/u007" target="_blank">สมัครผ่าน LINE</a> หรือแอด 𝙇𝙄𝙉𝙀: @u007 (มีแอด)</p>
         </div>
-        <div class="content">
+        <div class="content promotion">
             <h2>โปรโมชั่นพิเศษ</h2>
-            <p>สมัครสมาชิกเพียง 100 บาท รับฟรีชุดบอล 1 ชุด หรือแก้วเก็บความเย็น 1 ใบ</p>
-            <p>สมัครเพียง 100 บาท ไม่ต้องทำเทิร์น</p>
+            <img src="https://drive.google.com/uc?export=view&id=1sAyFSj6NVAk4w4VDcI24qtEFS4wEDXqr" alt="โปรโมชั่นจัดหนัก">
+            <p>ฝากแรก 100 บาท เลือกรับ 1 อย่าง: ชุดบอล, แก้วเก็บความเย็น, ลำโพงบลูทูธ</p>
+            <p>ฝากแรก 300 บาท เลือกรับ 1 อย่าง: รองเท้าแตะ, สมาร์ทวอทช์, หม้อไฟฟ้า</p>
         </div>
         <div class="content">
             <h2>การแทงบอลออนไลน์</h2>
