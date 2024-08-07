@@ -54,7 +54,7 @@
         }
         .promotion img {
             width: 100%;
-            max-width: 600px;
+            max-width: 400px; /* ลดขนาดภาพ */
             height: auto;
             border-radius: 8px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -121,7 +121,7 @@
             <p>หากคุณมีคำถามหรือข้อสงสัยใดๆ สามารถติดต่อเราได้ผ่านช่องทางดังนี้:</p>
             <ul>
                 <li>โทร: 123-456-7890</li>
-                <li>อีเมล: support@ufa007.com</li>
+                <li>สนใจสมัคร: โปร รับชุดบอลฟรี </li>
                 <li>แอดไลน์: <a href="https://page.line.me/u007" target="_blank">LINE @u007</a></li>
             </ul>
         </div>
